@@ -22,7 +22,7 @@ See [AddAutoReset](Add-Auto-Reset) for   instructions to add this to your board.
 # Installation #
   1. Install arduino software.
   1. Unpack the avr-netino-`*`.zip file in the arduino installation directory. This will add avrnetio under hardware and patch SD lib in libraries. Libraries for the Add-on hardware are installed too.
-  1. If you install from the mercurial repository, you have to compile the bootloader and to create the boards.txt file in hardware/avrnetio/.
+  1. If you install from the source repository, you have to compile the bootloader and to create the boards.txt file in hardware/avrnetio/.
 
 # burning bootloader #
   1. connect your board with your isp programmer
@@ -37,4 +37,12 @@ See [AddAutoReset](Add-Auto-Reset) for   instructions to add this to your board.
   1. write a sketch or load an example - look at [WhatYouGet](What-You-Get) for differences to arduino boards
   1. select avrnetio w/ _your ATmega_ from **Tools->Board**
   1. hit upload button
-> Have fun.
+
+# included libraries #
+  * [UIPEthernet](https://github.com/ntruchsess/arduino_uip) supports the ethernet chip of the AVR-Net-IO
+  * [LiquidCrystal I2C](http://hmario.home.xs4all.nl/arduino/LiquidCrystal_I2C/) with patches to support
+the LCD on the Add-On board
+  * [JeeLib](http://jeelabs.net/projects/jeelib) to access the RFM12(B)
+
+  _Have fun._
+
